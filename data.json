@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:56:53.335806+00:00",
+  "generated_at": "2026-12-05T20:29:10.830118+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 3.89,
@@ -208,7 +208,7 @@
       "error": null
     },
     "bitcoin": {
-      "value": 43221,
+      "value": 43394,
       "unit": "USD",
       "as_of": "2026-12-05",
       "source": "CoinGecko",
@@ -1178,7 +1178,7 @@
       "prev_close": 1596.05,
       "pct_1d": -0.85,
       "abs_1d": -13.64,
-      "quote_time": "2026-12-04T08:59:45+00:00",
+      "quote_time": "2026-12-04T08:59:44+00:00",
       "as_of": "2026-12-04",
       "source": "Yahoo Finance ^KLSE — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1328,7 +1328,7 @@
       "prev_close": 4.1672,
       "pct_1d": 0.5,
       "abs_1d": 0.0208,
-      "quote_time": "2026-12-05T03:30:37+00:00",
+      "quote_time": "2026-12-05T03:30:30+00:00",
       "as_of": "2026-12-05",
       "source": "Yahoo Finance MYR=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1343,7 +1343,7 @@
       "prev_close": 1.0844,
       "pct_1d": -0.13,
       "abs_1d": -0.0014,
-      "quote_time": "2026-12-04T22:29:31+00:00",
+      "quote_time": "2026-12-04T22:29:10+00:00",
       "as_of": "2026-12-04",
       "source": "Yahoo Finance EURUSD=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1410,15 +1410,15 @@
       "error": null
     },
     "btc": {
-      "value": 43217.48,
+      "value": 43235.2,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
       "prev_close": 45358.29,
-      "pct_1d": -4.72,
-      "abs_1d": -2140.8091,
-      "quote_time": "2026-12-05T11:57:25+00:00",
+      "pct_1d": -4.68,
+      "abs_1d": -2123.0891,
+      "quote_time": "2026-12-05T20:29:42+00:00",
       "as_of": "2026-12-05",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
