@@ -1,7 +1,7 @@
 {
  "10Y Treasury": "watch",
  "30Y Treasury": "watch",
- "CPI (YoY)": "danger",
+ "CPI (YoY)": "watch",
  "Debt / GDP": "watch",
  "VIX": "watch",
  "Shiller CAPE": "watch",
@@ -34,7 +34,7 @@
  "EM Stress Score": "watch",
  "Financial Conditions (NFCI)": "normal",
  "US Initial Jobless Claims": "normal",
- "Dollar Index (DXY, ICE)": "watch",
+ "Dollar Index (DXY, ICE)": "danger",
  "KLCI drawdown from 1Y high": "watch",
  "FMCG Input Cost Pressure": "watch",
  "Sugar — 12M change in MYR": "danger",
