@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:29:50.495104+00:00",
+  "generated_at": "2026-12-12T14:47:50.062557+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,9 +208,9 @@
       "error": null
     },
     "bitcoin": {
-      "value": 46877,
+      "value": 48071,
       "unit": "USD",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "CoinGecko",
       "tier": "live-api",
       "error": null
@@ -218,7 +218,7 @@
     "gold": {
       "value": 3731.419922,
       "unit": "USD/oz",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "gold-api.com",
       "tier": "live-api",
       "error": null
@@ -560,16 +560,16 @@
       "as_of": "2026-12-09",
       "drain_13w": -18,
       "source": "derived: Fed total assets − TGA − overnight RRP, weekly H.4.1 date [FRED:WALCL, FRED:WTREGEN, FRED:RRPONTSYD]",
-      "tier": "stale",
-      "error": "HTTP Error 502: Bad Gateway"
+      "tier": "live-api",
+      "error": null
     },
     "net_liquidity_drain_13w": {
       "value": -18,
       "unit": "USD bn (+ = draining, 13W)",
       "as_of": "2026-12-09",
       "source": "derived from net liquidity: −(today − 13 weeks ago) [FRED:WALCL, FRED:WTREGEN, FRED:RRPONTSYD]",
-      "tier": "stale",
-      "error": "HTTP Error 502: Bad Gateway"
+      "tier": "live-api",
+      "error": null
     },
     "curve_3m10y": {
       "value": 0.51,
@@ -665,7 +665,7 @@
     "em_stress_score": {
       "value": 2,
       "unit": "/ 7 flags",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "derived: count of {CNY,KRW,TWD,INR,MXN,BRL} down >5% vs USD over 3M, plus EM corp OAS >5% [FRED:DEXCHUS, FRED:DEXKOUS, FRED:DEXTAUS, FRED:DEXINUS, FRED:DEXMXUS, FRED:DEXBZUS, FRED:BAMLEMCBPIOAS]",
       "tier": "live-api",
       "error": null
@@ -758,9 +758,9 @@
       "error": null
     },
     "klci_drawdown": {
-      "value": 13.25,
+      "value": 13.52,
       "unit": "% below 1Y high",
-      "level": 1536.48,
+      "level": 1531.84,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^KLSE 1Y daily closes — best-effort, unofficial; drawdown from trailing-1-year high",
       "tier": "live-api",
@@ -877,7 +877,7 @@
     "pressure_score": {
       "value": 2,
       "unit": "/ 5 inputs up >15% in MYR",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "derived: count of sugar, wheat, cocoa, coffee, palm oil whose 12M price change in ringgit terms exceeds +15%",
       "tier": "live-api",
       "error": null
@@ -1058,10 +1058,10 @@
       "error": null
     },
     "sp500_drawdown": {
-      "value": 9.88,
+      "value": 9.63,
       "unit": "% below 1Y high",
-      "level": 7046.57,
-      "as_of": "2026-12-10",
+      "level": 7066.17,
+      "as_of": "2026-12-11",
       "source": "FRED:SP500 (S&P 500 close; drawdown from trailing-1-year high)",
       "tier": "live-api",
       "error": null
@@ -1130,9 +1130,9 @@
       "label": "Nikkei 225",
       "group": "Equities",
       "symbol": "^N225",
-      "prev_close": 59354.99,
-      "pct_1d": -3.02,
-      "abs_1d": -1790.3783,
+      "prev_close": 59814.04,
+      "pct_1d": -3.76,
+      "abs_1d": -2249.4291,
       "quote_time": "2026-12-11T06:45:03+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^N225 — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1145,9 +1145,9 @@
       "label": "Hang Seng",
       "group": "Equities",
       "symbol": "^HSI",
-      "prev_close": 22443.29,
-      "pct_1d": -0.96,
-      "abs_1d": -215.8791,
+      "prev_close": 22424.43,
+      "pct_1d": -0.88,
+      "abs_1d": -197.0197,
       "quote_time": "2026-12-11T08:08:58+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^HSI — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1160,9 +1160,9 @@
       "label": "KOSPI",
       "group": "Equities",
       "symbol": "^KS11",
-      "prev_close": 5260.88,
-      "pct_1d": -3.74,
-      "abs_1d": -196.5599,
+      "prev_close": 5351.09,
+      "pct_1d": -5.36,
+      "abs_1d": -286.7698,
       "quote_time": "2026-12-11T11:05:40+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^KS11 — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1175,9 +1175,9 @@
       "label": "FBM KLCI",
       "group": "Equities",
       "symbol": "^KLSE",
-      "prev_close": 1538.79,
-      "pct_1d": -0.45,
-      "abs_1d": -6.95,
+      "prev_close": 1536.48,
+      "pct_1d": -0.3,
+      "abs_1d": -4.64,
       "quote_time": "2026-12-11T08:59:45+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^KLSE — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1190,9 +1190,9 @@
       "label": "Shanghai Composite",
       "group": "Equities",
       "symbol": "000001.SS",
-      "prev_close": 3635.07,
-      "pct_1d": -0.16,
-      "abs_1d": -5.973,
+      "prev_close": 3652.71,
+      "pct_1d": -0.65,
+      "abs_1d": -23.61,
       "quote_time": "2026-12-11T07:00:29+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance 000001.SS — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1220,9 +1220,9 @@
       "label": "DAX",
       "group": "Equities",
       "symbol": "^GDAXI",
-      "prev_close": 25975.26,
-      "pct_1d": -2.54,
-      "abs_1d": -659.6598,
+      "prev_close": 25605.05,
+      "pct_1d": -1.13,
+      "abs_1d": -289.4508,
       "quote_time": "2026-12-11T17:00:00+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^GDAXI — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1235,9 +1235,9 @@
       "label": "CAC 40",
       "group": "Equities",
       "symbol": "^FCHI",
-      "prev_close": 8375.78,
-      "pct_1d": -1.74,
-      "abs_1d": -145.4903,
+      "prev_close": 8260.81,
+      "pct_1d": -0.37,
+      "abs_1d": -30.5196,
       "quote_time": "2026-12-11T17:05:02+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^FCHI — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1320,16 +1320,16 @@
       "error": null
     },
     "usdmyr": {
-      "value": 4.171,
+      "value": 4.1705,
       "unit": "MYR",
       "label": "USD/MYR",
       "group": "FX",
       "symbol": "MYR=X",
-      "prev_close": 4.1307,
-      "pct_1d": 0.98,
-      "abs_1d": 0.0403,
-      "quote_time": "2026-12-11T22:21:25+00:00",
-      "as_of": "2026-12-11",
+      "prev_close": 4.1444,
+      "pct_1d": 0.63,
+      "abs_1d": 0.0261,
+      "quote_time": "2026-12-12T03:30:51+00:00",
+      "as_of": "2026-12-12",
       "source": "Yahoo Finance MYR=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
@@ -1350,14 +1350,14 @@
       "error": null
     },
     "wti": {
-      "value": 76.95,
+      "value": 77.2,
       "unit": "USD/bbl",
       "label": "WTI crude (front month)",
       "group": "Commodities",
       "symbol": "CL=F",
       "prev_close": 81.91,
-      "pct_1d": -6.06,
-      "abs_1d": -4.96,
+      "pct_1d": -5.75,
+      "abs_1d": -4.71,
       "quote_time": "2026-12-11T21:59:58+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance CL=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1365,14 +1365,14 @@
       "error": null
     },
     "brent": {
-      "value": 82.74,
+      "value": 83.04,
       "unit": "USD/bbl",
       "label": "Brent crude (front month)",
       "group": "Commodities",
       "symbol": "BZ=F",
       "prev_close": 90.18,
-      "pct_1d": -8.25,
-      "abs_1d": -7.44,
+      "pct_1d": -7.92,
+      "abs_1d": -7.14,
       "quote_time": "2026-12-11T21:59:33+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance BZ=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1380,14 +1380,14 @@
       "error": null
     },
     "gold": {
-      "value": 3753.4,
+      "value": 3743.7,
       "unit": "USD/oz",
       "label": "Gold (front month)",
       "group": "Commodities",
       "symbol": "GC=F",
       "prev_close": 3745.8,
-      "pct_1d": 0.2,
-      "abs_1d": 7.6,
+      "pct_1d": -0.06,
+      "abs_1d": -2.1,
       "quote_time": "2026-12-11T21:59:55+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance GC=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1395,14 +1395,14 @@
       "error": null
     },
     "copper": {
-      "value": 5.489,
+      "value": 5.464,
       "unit": "USD/lb",
       "label": "Copper (front month)",
       "group": "Commodities",
       "symbol": "HG=F",
       "prev_close": 5.475,
-      "pct_1d": 0.26,
-      "abs_1d": 0.014,
+      "pct_1d": -0.2,
+      "abs_1d": -0.011,
       "quote_time": "2026-12-11T21:59:58+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance HG=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1410,16 +1410,16 @@
       "error": null
     },
     "btc": {
-      "value": 46885.64,
+      "value": 48075.99,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
-      "prev_close": 46876.63,
-      "pct_1d": 0.02,
-      "abs_1d": 9.0111,
-      "quote_time": "2026-12-11T23:31:03+00:00",
-      "as_of": "2026-12-11",
+      "prev_close": 46930.45,
+      "pct_1d": 2.44,
+      "abs_1d": 1145.5447,
+      "quote_time": "2026-12-12T14:48:21+00:00",
+      "as_of": "2026-12-12",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
@@ -2259,6 +2259,7 @@
       "direction": "headwind",
       "score": -1,
       "why": [
+        "net liquidity +18bn over 13W, flat (0)",
         "real yield 1M +0.02pp (0)",
         "broad USD 1M +2.6% (−1)"
       ]
@@ -2266,7 +2267,7 @@
     "ipo_window": {
       "state": "CAUTION",
       "flags": 3,
-      "of": 5,
+      "of": 6,
       "checks": [
         {
           "name": "VIX",
@@ -2276,7 +2277,7 @@
         },
         {
           "name": "KLCI drawdown from 1Y high",
-          "value": 13.25,
+          "value": 13.52,
           "bad": true,
           "rule": "> 10% = local buyers nursing losses"
         },
@@ -2300,8 +2301,8 @@
         },
         {
           "name": "Net liquidity drain (13W)",
-          "value": null,
-          "bad": null,
+          "value": -18,
+          "bad": false,
           "rule": "> USD 200bn drained = liquidity headwind"
         }
       ],
