@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:57:50.834408+00:00",
+  "generated_at": "2026-12-13T21:35:07.947158+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,7 +208,7 @@
       "error": null
     },
     "bitcoin": {
-      "value": 48472,
+      "value": 47916,
       "unit": "USD",
       "as_of": "2026-12-13",
       "source": "CoinGecko",
@@ -1320,15 +1320,15 @@
       "error": null
     },
     "usdmyr": {
-      "value": 4.1705,
+      "value": 4.171,
       "unit": "MYR",
       "label": "USD/MYR",
       "group": "FX",
       "symbol": "MYR=X",
       "prev_close": 4.1444,
-      "pct_1d": 0.63,
-      "abs_1d": 0.0261,
-      "quote_time": "2026-12-13T03:30:35+00:00",
+      "pct_1d": 0.64,
+      "abs_1d": 0.0266,
+      "quote_time": "2026-12-13T17:39:06+00:00",
       "as_of": "2026-12-13",
       "source": "Yahoo Finance MYR=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1343,7 +1343,7 @@
       "prev_close": 1.0892,
       "pct_1d": -0.93,
       "abs_1d": -0.0101,
-      "quote_time": "2026-12-11T22:29:45+00:00",
+      "quote_time": "2026-12-11T22:29:40+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance EURUSD=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1410,15 +1410,15 @@
       "error": null
     },
     "btc": {
-      "value": 48414.98,
+      "value": 47911.34,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
-      "prev_close": 46930.45,
-      "pct_1d": 3.16,
-      "abs_1d": 1484.5347,
-      "quote_time": "2026-12-13T05:58:24+00:00",
+      "prev_close": 47602.06,
+      "pct_1d": 0.65,
+      "abs_1d": 309.2775,
+      "quote_time": "2026-12-13T21:35:42+00:00",
       "as_of": "2026-12-13",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
