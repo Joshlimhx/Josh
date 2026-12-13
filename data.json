@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:47:50.062557+00:00",
+  "generated_at": "2026-12-13T05:57:50.834408+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,9 +208,9 @@
       "error": null
     },
     "bitcoin": {
-      "value": 48071,
+      "value": 48472,
       "unit": "USD",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "source": "CoinGecko",
       "tier": "live-api",
       "error": null
@@ -218,7 +218,7 @@
     "gold": {
       "value": 3731.419922,
       "unit": "USD/oz",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "source": "gold-api.com",
       "tier": "live-api",
       "error": null
@@ -665,7 +665,7 @@
     "em_stress_score": {
       "value": 2,
       "unit": "/ 7 flags",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "source": "derived: count of {CNY,KRW,TWD,INR,MXN,BRL} down >5% vs USD over 3M, plus EM corp OAS >5% [FRED:DEXCHUS, FRED:DEXKOUS, FRED:DEXTAUS, FRED:DEXINUS, FRED:DEXMXUS, FRED:DEXBZUS, FRED:BAMLEMCBPIOAS]",
       "tier": "live-api",
       "error": null
@@ -877,7 +877,7 @@
     "pressure_score": {
       "value": 2,
       "unit": "/ 5 inputs up >15% in MYR",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "source": "derived: count of sugar, wheat, cocoa, coffee, palm oil whose 12M price change in ringgit terms exceeds +15%",
       "tier": "live-api",
       "error": null
@@ -1178,7 +1178,7 @@
       "prev_close": 1536.48,
       "pct_1d": -0.3,
       "abs_1d": -4.64,
-      "quote_time": "2026-12-11T08:59:45+00:00",
+      "quote_time": "2026-12-11T08:59:44+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance ^KLSE — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1193,7 +1193,7 @@
       "prev_close": 3652.71,
       "pct_1d": -0.65,
       "abs_1d": -23.61,
-      "quote_time": "2026-12-11T07:00:29+00:00",
+      "quote_time": "2026-12-11T07:00:25+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance 000001.SS — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1328,8 +1328,8 @@
       "prev_close": 4.1444,
       "pct_1d": 0.63,
       "abs_1d": 0.0261,
-      "quote_time": "2026-12-12T03:30:51+00:00",
-      "as_of": "2026-12-12",
+      "quote_time": "2026-12-13T03:30:35+00:00",
+      "as_of": "2026-12-13",
       "source": "Yahoo Finance MYR=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
@@ -1343,7 +1343,7 @@
       "prev_close": 1.0892,
       "pct_1d": -0.93,
       "abs_1d": -0.0101,
-      "quote_time": "2026-12-11T22:29:09+00:00",
+      "quote_time": "2026-12-11T22:29:45+00:00",
       "as_of": "2026-12-11",
       "source": "Yahoo Finance EURUSD=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1410,16 +1410,16 @@
       "error": null
     },
     "btc": {
-      "value": 48075.99,
+      "value": 48414.98,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
       "prev_close": 46930.45,
-      "pct_1d": 2.44,
-      "abs_1d": 1145.5447,
-      "quote_time": "2026-12-12T14:48:21+00:00",
-      "as_of": "2026-12-12",
+      "pct_1d": 3.16,
+      "abs_1d": 1484.5347,
+      "quote_time": "2026-12-13T05:58:24+00:00",
+      "as_of": "2026-12-13",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
