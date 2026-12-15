@@ -1,103 +1,103 @@
 {
-  "generated_at": "2026-12-14T14:04:05.395798+00:00",
+  "generated_at": "2026-12-15T12:00:25.846351+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:DFF",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
-          "abs": 0.25,
-          "pct": 6.43
+          "ref": "2026-12-10",
+          "abs": 0.0,
+          "pct": 0.0
         },
         "w1": {
-          "ref": "2026-12-03",
+          "ref": "2026-12-04",
           "abs": 0.25,
           "pct": 6.43
         },
         "m1": {
-          "ref": "2026-11-10",
+          "ref": "2026-11-11",
           "abs": 0.26,
           "pct": 6.7
         }
       }
     },
     "ust_10y": {
-      "value": 4.93,
+      "value": 4.88,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:DGS10",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
-          "abs": 0.01,
-          "pct": 0.2
+          "ref": "2026-12-10",
+          "abs": -0.05,
+          "pct": -1.01
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": -0.15,
-          "pct": -2.95
+          "ref": "2026-12-04",
+          "abs": -0.13,
+          "pct": -2.59
         },
         "m1": {
           "ref": "2026-11-10",
-          "abs": -0.05,
-          "pct": -1.0
+          "abs": -0.1,
+          "pct": -2.01
         }
       }
     },
     "ust_30y": {
-      "value": 5.3,
+      "value": 5.26,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:DGS30",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
-          "abs": -0.01,
-          "pct": -0.19
+          "ref": "2026-12-10",
+          "abs": -0.04,
+          "pct": -0.75
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": -0.12,
-          "pct": -2.21
+          "ref": "2026-12-04",
+          "abs": -0.11,
+          "pct": -2.05
         },
         "m1": {
           "ref": "2026-11-10",
-          "abs": -0.05,
-          "pct": -0.93
+          "abs": -0.09,
+          "pct": -1.68
         }
       }
     },
     "ust_2y": {
-      "value": 4.78,
+      "value": 4.74,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:DGS2",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
-          "abs": 0.0,
-          "pct": 0.0
+          "ref": "2026-12-10",
+          "abs": -0.04,
+          "pct": -0.84
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": -0.08,
-          "pct": -1.65
+          "ref": "2026-12-04",
+          "abs": -0.05,
+          "pct": -1.04
         },
         "m1": {
           "ref": "2026-11-10",
-          "abs": 0.05,
-          "pct": 1.06
+          "abs": 0.01,
+          "pct": 0.21
         }
       }
     },
@@ -161,27 +161,27 @@
       }
     },
     "vix": {
-      "value": 26.23,
+      "value": 23.25,
       "unit": "",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:VIXCLS",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
-          "abs": 5.5,
-          "pct": 26.53
+          "ref": "2026-12-10",
+          "abs": -2.98,
+          "pct": -11.36
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": 7.77,
-          "pct": 42.09
+          "ref": "2026-12-04",
+          "abs": 1.58,
+          "pct": 7.29
         },
         "m1": {
-          "ref": "2026-11-10",
-          "abs": 6.77,
-          "pct": 34.79
+          "ref": "2026-11-11",
+          "abs": 5.76,
+          "pct": 32.93
         }
       }
     },
@@ -208,17 +208,17 @@
       "error": null
     },
     "bitcoin": {
-      "value": 46827,
+      "value": 45321,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "CoinGecko",
       "tier": "live-api",
       "error": null
     },
     "gold": {
-      "value": 3703.850098,
+      "value": 3697.530029,
       "unit": "USD/oz",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "gold-api.com",
       "tier": "live-api",
       "error": null
@@ -226,24 +226,24 @@
   },
   "japan": {
     "jgb_curve": {
-      "value": 2.586,
+      "value": 2.591,
       "curve": {
-        "10Y": 2.586,
-        "20Y": 3.536,
-        "30Y": 3.895,
-        "40Y": 3.969,
-        "2Y": 1.796
+        "10Y": 2.591,
+        "20Y": 3.523,
+        "30Y": 3.883,
+        "40Y": 3.96,
+        "2Y": 1.791
       },
       "unit": "%",
-      "as_of": "2026/12/11",
+      "as_of": "2026/12/14",
       "source": "MOF Japan — 国債金利情報 (jgbcme.csv)",
       "tier": "live-api",
       "error": null
     },
     "usdjpy": {
-      "value": 161.2,
+      "value": 161.87,
       "unit": "JPY per USD",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "source": "Frankfurter (ECB reference rates)",
       "tier": "live-api",
       "error": null
@@ -352,81 +352,81 @@
       }
     },
     "fx_cny": {
-      "value": -0.61,
+      "value": -0.41,
       "unit": "% (+ = weaker vs USD, 3M)",
-      "level": 6.6701,
-      "as_of": "2026-12-04",
+      "level": 6.6808,
+      "as_of": "2026-12-11",
       "source": "FRED:DEXCHUS (China yuan per USD, daily; 3-month change)",
       "tier": "live-api",
       "error": null
     },
     "fx_krw": {
-      "value": -2.16,
+      "value": -1.12,
       "unit": "% (+ = weaker vs USD, 3M)",
-      "level": 1317.46,
-      "as_of": "2026-12-04",
+      "level": 1325.28,
+      "as_of": "2026-12-11",
       "source": "FRED:DEXKOUS (Korean won per USD, daily; 3-month change)",
       "tier": "live-api",
       "error": null
     },
     "fx_twd": {
-      "value": 4.39,
+      "value": 4.49,
       "unit": "% (+ = weaker vs USD, 3M)",
-      "level": 33.02,
-      "as_of": "2026-12-04",
+      "level": 33.06,
+      "as_of": "2026-12-11",
       "source": "FRED:DEXTAUS (Taiwan dollar per USD, daily; 3-month change)",
       "tier": "live-api",
       "error": null
     },
     "fx_inr": {
-      "value": -1.61,
+      "value": -3.37,
       "unit": "% (+ = weaker vs USD, 3M)",
-      "level": 92.97,
-      "as_of": "2026-12-04",
+      "level": 92.33,
+      "as_of": "2026-12-11",
       "source": "FRED:DEXINUS (Indian rupee per USD, daily; 3-month change)",
       "tier": "live-api",
       "error": null
     },
     "fx_mxn": {
-      "value": 17.08,
+      "value": 16.9,
       "unit": "% (+ = weaker vs USD, 3M)",
-      "level": 19.744,
-      "as_of": "2026-12-04",
+      "level": 19.839,
+      "as_of": "2026-12-11",
       "source": "FRED:DEXMXUS (Mexican peso per USD, daily; 3-month change)",
       "tier": "live-api",
       "error": null
     },
     "fx_brl": {
-      "value": 10.8,
+      "value": 12.33,
       "unit": "% (+ = weaker vs USD, 3M)",
-      "level": 5.6746,
-      "as_of": "2026-12-04",
+      "level": 5.7299,
+      "as_of": "2026-12-11",
       "source": "FRED:DEXBZUS (Brazilian real per USD, daily; 3-month change)",
       "tier": "live-api",
       "error": null
     },
     "em_corp_oas": {
-      "value": 1.94,
+      "value": 1.96,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:BAMLEMCBPIOAS (ICE BofA EM corporate OAS)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
-          "abs": 0.03,
-          "pct": 1.57
+          "ref": "2026-12-10",
+          "abs": 0.02,
+          "pct": 1.03
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": 0.08,
-          "pct": 4.3
+          "ref": "2026-12-04",
+          "abs": 0.06,
+          "pct": 3.16
         },
         "m1": {
-          "ref": "2026-11-10",
-          "abs": 0.22,
-          "pct": 12.79
+          "ref": "2026-11-11",
+          "abs": 0.24,
+          "pct": 13.95
         }
       }
     },
@@ -481,52 +481,52 @@
       }
     },
     "breakeven_10y": {
-      "value": 2.09,
+      "value": 2.08,
       "unit": "%",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "source": "FRED:T10YIE (10Y breakeven inflation)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-10",
-          "abs": -0.04,
-          "pct": -1.88
+          "ref": "2026-12-11",
+          "abs": -0.01,
+          "pct": -0.48
         },
         "w1": {
-          "ref": "2026-12-04",
-          "abs": -0.02,
-          "pct": -0.95
+          "ref": "2026-12-07",
+          "abs": -0.04,
+          "pct": -1.89
         },
         "m1": {
-          "ref": "2026-11-10",
-          "abs": -0.11,
-          "pct": -5.0
+          "ref": "2026-11-13",
+          "abs": -0.16,
+          "pct": -7.14
         }
       }
     },
     "real_yield_10y": {
-      "value": 2.8,
+      "value": 2.79,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:DFII10 (10Y TIPS real yield)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
+          "ref": "2026-12-10",
           "abs": -0.01,
           "pct": -0.36
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": -0.15,
-          "pct": -5.08
+          "ref": "2026-12-04",
+          "abs": -0.11,
+          "pct": -3.79
         },
         "m1": {
           "ref": "2026-11-10",
-          "abs": 0.02,
-          "pct": 0.72
+          "abs": 0.01,
+          "pct": 0.36
         }
       }
     },
@@ -572,27 +572,27 @@
       "error": null
     },
     "curve_3m10y": {
-      "value": 0.51,
+      "value": 0.47,
       "unit": "pp",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "source": "FRED:T10Y3M (10Y minus 3M Treasury — the Fed's preferred curve recession signal)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-10",
-          "abs": -0.06,
-          "pct": -10.53
+          "ref": "2026-12-11",
+          "abs": -0.04,
+          "pct": -7.84
         },
         "w1": {
-          "ref": "2026-12-04",
-          "abs": -0.16,
-          "pct": -23.88
+          "ref": "2026-12-07",
+          "abs": -0.17,
+          "pct": -26.56
         },
         "m1": {
-          "ref": "2026-11-10",
-          "abs": -0.17,
-          "pct": -25.0
+          "ref": "2026-11-13",
+          "abs": -0.36,
+          "pct": -43.37
         }
       }
     },
@@ -622,27 +622,27 @@
       }
     },
     "us_ig_credit_spread": {
-      "value": 0.97,
+      "value": 0.99,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:BAMLC0A0CM (ICE BofA US Corporate (investment-grade) OAS)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
+          "ref": "2026-12-10",
           "abs": 0.02,
-          "pct": 2.11
+          "pct": 2.06
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": 0.04,
-          "pct": 4.3
+          "ref": "2026-12-04",
+          "abs": 0.05,
+          "pct": 5.32
         },
         "m1": {
-          "ref": "2026-11-10",
-          "abs": 0.07,
-          "pct": 7.78
+          "ref": "2026-11-11",
+          "abs": 0.09,
+          "pct": 10.0
         }
       }
     },
@@ -665,7 +665,7 @@
     "em_stress_score": {
       "value": 2,
       "unit": "/ 7 flags",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "derived: count of {CNY,KRW,TWD,INR,MXN,BRL} down >5% vs USD over 3M, plus EM corp OAS >5% [FRED:DEXCHUS, FRED:DEXKOUS, FRED:DEXTAUS, FRED:DEXINUS, FRED:DEXMXUS, FRED:DEXBZUS, FRED:BAMLEMCBPIOAS]",
       "tier": "live-api",
       "error": null
@@ -679,8 +679,8 @@
       "as_of": "2026-11-05",
       "change_at_last_decision": 0,
       "source": "BNM public API (api.bnm.gov.my) — Overnight Policy Rate, date = last decision that set this level",
-      "tier": "stale",
-      "error": "HTTP Error 403: Forbidden"
+      "tier": "live-api",
+      "error": null
     },
     "cpi_yoy": {
       "value": 1.92,
@@ -707,61 +707,61 @@
       "error": null
     },
     "interbank_3m": {
-      "value": 3.75,
+      "value": 3.79,
       "unit": "%",
-      "as_of": "2026-12-11",
-      "overnight": 2.79,
+      "as_of": "2026-12-15",
+      "overnight": 2.78,
       "source": "BNM public API (api.bnm.gov.my) — interbank 3-month rate; compare with the OPR for funding-cost stress",
-      "tier": "stale",
-      "error": "HTTP Error 403: Forbidden"
+      "tier": "live-api",
+      "error": null
     },
     "usd_myr": {
-      "value": 4.186,
+      "value": 4.171,
       "unit": "MYR per USD",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-11",
       "source": "FRED:DEXMAUS (Malaysian ringgit per USD, daily (Fed H.10))",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-03",
-          "abs": 0.019,
-          "pct": 0.46
+          "ref": "2026-12-10",
+          "abs": 0.0275,
+          "pct": 0.66
         },
         "w1": {
-          "ref": "2026-11-27",
-          "abs": 0.0655,
-          "pct": 1.59
+          "ref": "2026-12-04",
+          "abs": -0.015,
+          "pct": -0.36
         },
         "m1": {
-          "ref": "2026-11-04",
-          "abs": 0.1251,
-          "pct": 3.08
+          "ref": "2026-11-10",
+          "abs": 0.1167,
+          "pct": 2.88
         }
       }
     },
     "myr_3m_move": {
-      "value": 3.55,
+      "value": 2.52,
       "unit": "% (+ = weaker vs USD, 3M)",
-      "level": 4.186,
-      "as_of": "2026-12-04",
+      "level": 4.171,
+      "as_of": "2026-12-11",
       "source": "FRED:DEXMAUS (Malaysian ringgit per USD, daily; 3-month change)",
       "tier": "live-api",
       "error": null
     },
     "klci": {
-      "value": 1523.67,
+      "value": 1522.6,
       "unit": "pts",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^KLSE (FBM KLCI) — best-effort, unofficial; Bursa Malaysia is the official source",
       "tier": "live-api",
       "error": null
     },
     "klci_drawdown": {
-      "value": 13.98,
+      "value": 14.04,
       "unit": "% below 1Y high",
-      "level": 1523.67,
-      "as_of": "2026-12-14",
+      "level": 1522.6,
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^KLSE 1Y daily closes — best-effort, unofficial; drawdown from trailing-1-year high",
       "tier": "live-api",
       "error": null
@@ -877,7 +877,7 @@
     "pressure_score": {
       "value": 2,
       "unit": "/ 5 inputs up >15% in MYR",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "derived: count of sugar, wheat, cocoa, coffee, palm oil whose 12M price change in ringgit terms exceeds +15%",
       "tier": "live-api",
       "error": null
@@ -1095,331 +1095,331 @@
   "markets": {
     "_purpose": "Near-real-time market quotes with the move vs the previous close. Refreshed every few hours by the automation; the quote time shows how old each price is (markets are closed at weekends).",
     "sp500": {
-      "value": 7066.17,
+      "value": 6984.58,
       "unit": "pts",
       "label": "S&P 500",
       "group": "Equities",
       "symbol": "^GSPC",
-      "prev_close": 7046.57,
-      "pct_1d": 0.28,
-      "abs_1d": 19.6002,
-      "quote_time": "2026-12-11T21:39:52+00:00",
-      "as_of": "2026-12-11",
+      "prev_close": 7066.17,
+      "pct_1d": -1.15,
+      "abs_1d": -81.5899,
+      "quote_time": "2026-12-14T21:53:31+00:00",
+      "as_of": "2026-12-14",
       "source": "Yahoo Finance ^GSPC — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "nasdaq": {
-      "value": 23587.96,
+      "value": 23308.75,
       "unit": "pts",
       "label": "Nasdaq Composite",
       "group": "Equities",
       "symbol": "^IXIC",
-      "prev_close": 23334.34,
-      "pct_1d": 1.09,
-      "abs_1d": 253.6202,
-      "quote_time": "2026-12-11T22:15:59+00:00",
-      "as_of": "2026-12-11",
+      "prev_close": 23587.96,
+      "pct_1d": -1.18,
+      "abs_1d": -279.2109,
+      "quote_time": "2026-12-14T22:15:59+00:00",
+      "as_of": "2026-12-14",
       "source": "Yahoo Finance ^IXIC — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "nikkei": {
-      "value": 58683.56,
+      "value": 58198.21,
       "unit": "pts",
       "label": "Nikkei 225",
       "group": "Equities",
       "symbol": "^N225",
-      "prev_close": 57564.61,
-      "pct_1d": 1.94,
-      "abs_1d": 1118.9506,
-      "quote_time": "2026-12-14T06:45:03+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 58683.56,
+      "pct_1d": -0.83,
+      "abs_1d": -485.3486,
+      "quote_time": "2026-12-15T06:45:03+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^N225 — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "hsi": {
-      "value": 22332.37,
+      "value": 22126.36,
       "unit": "pts",
       "label": "Hang Seng",
       "group": "Equities",
       "symbol": "^HSI",
-      "prev_close": 22227.41,
-      "pct_1d": 0.47,
-      "abs_1d": 104.9598,
-      "quote_time": "2026-12-14T08:08:24+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 22332.37,
+      "pct_1d": -0.92,
+      "abs_1d": -206.0091,
+      "quote_time": "2026-12-15T08:09:12+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^HSI — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "kospi": {
-      "value": 5131.24,
+      "value": 5010.04,
       "unit": "pts",
       "label": "KOSPI",
       "group": "Equities",
       "symbol": "^KS11",
-      "prev_close": 5064.32,
-      "pct_1d": 1.32,
-      "abs_1d": 66.9202,
-      "quote_time": "2026-12-14T11:05:40+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 5131.24,
+      "pct_1d": -2.36,
+      "abs_1d": -121.2002,
+      "quote_time": "2026-12-15T11:05:40+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^KS11 — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "klci": {
-      "value": 1523.67,
+      "value": 1522.6,
       "unit": "pts",
       "label": "FBM KLCI",
       "group": "Equities",
       "symbol": "^KLSE",
-      "prev_close": 1531.84,
-      "pct_1d": -0.53,
-      "abs_1d": -8.17,
-      "quote_time": "2026-12-14T08:59:45+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 1523.67,
+      "pct_1d": -0.07,
+      "abs_1d": -1.07,
+      "quote_time": "2026-12-15T08:59:45+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^KLSE — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "shcomp": {
-      "value": 3632.59,
+      "value": 3627.56,
       "unit": "pts",
       "label": "Shanghai Composite",
       "group": "Equities",
       "symbol": "000001.SS",
-      "prev_close": 3629.1,
-      "pct_1d": 0.1,
-      "abs_1d": 3.4871,
-      "quote_time": "2026-12-14T07:00:29+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 3632.58,
+      "pct_1d": -0.14,
+      "abs_1d": -5.021,
+      "quote_time": "2026-12-15T07:00:24+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance 000001.SS — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "sox": {
-      "value": 9167.84,
+      "value": 8886.08,
       "unit": "pts",
       "label": "Philadelphia Semiconductor (SOX) — Malaysia E&E proxy",
       "group": "Equities",
       "symbol": "^SOX",
-      "prev_close": 8794.95,
-      "pct_1d": 4.24,
-      "abs_1d": 372.8878,
-      "quote_time": "2026-12-11T22:15:59+00:00",
-      "as_of": "2026-12-11",
+      "prev_close": 9167.84,
+      "pct_1d": -3.07,
+      "abs_1d": -281.7568,
+      "quote_time": "2026-12-14T22:15:59+00:00",
+      "as_of": "2026-12-14",
       "source": "Yahoo Finance ^SOX — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "dax": {
-      "value": 25450.67,
+      "value": 25172.5,
       "unit": "pts",
       "label": "DAX",
       "group": "Equities",
       "symbol": "^GDAXI",
-      "prev_close": 25315.6,
-      "pct_1d": 0.53,
-      "abs_1d": 135.0704,
-      "quote_time": "2026-12-14T13:49:44+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 25358.32,
+      "pct_1d": -0.73,
+      "abs_1d": -185.8203,
+      "quote_time": "2026-12-15T11:47:25+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^GDAXI — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "cac": {
-      "value": 8255.37,
+      "value": 8167.55,
       "unit": "pts",
       "label": "CAC 40",
       "group": "Equities",
       "symbol": "^FCHI",
-      "prev_close": 8230.29,
-      "pct_1d": 0.3,
-      "abs_1d": 25.08,
-      "quote_time": "2026-12-14T13:49:30+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 8216.08,
+      "pct_1d": -0.59,
+      "abs_1d": -48.5301,
+      "quote_time": "2026-12-15T11:47:15+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^FCHI — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "ftse": {
-      "value": 10801.4,
+      "value": 10677.01,
       "unit": "pts",
       "label": "FTSE 100",
       "group": "Equities",
       "symbol": "^FTSE",
-      "prev_close": 10790.9,
-      "pct_1d": 0.1,
-      "abs_1d": 10.4996,
-      "quote_time": "2026-12-14T13:49:44+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 10757.7,
+      "pct_1d": -0.75,
+      "abs_1d": -80.6902,
+      "quote_time": "2026-12-15T11:47:25+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^FTSE — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "vix": {
-      "value": 23.38,
+      "value": 23.94,
       "unit": "",
       "label": "VIX",
       "group": "Risk & rates",
       "symbol": "^VIX",
-      "prev_close": 23.25,
-      "pct_1d": 0.56,
-      "abs_1d": 0.13,
-      "quote_time": "2026-12-14T13:49:31+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 24.61,
+      "pct_1d": -2.72,
+      "abs_1d": -0.67,
+      "quote_time": "2026-12-15T11:47:16+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance ^VIX — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "us10y": {
-      "value": 4.879,
+      "value": 4.859,
       "unit": "%",
       "label": "US 10Y yield",
       "group": "Risk & rates",
       "symbol": "^TNX",
       "prev_close": 4.883,
-      "pct_1d": -0.08,
-      "abs_1d": -0.004,
-      "quote_time": "2026-12-14T13:49:42+00:00",
+      "pct_1d": -0.49,
+      "abs_1d": -0.024,
+      "quote_time": "2026-12-14T19:59:52+00:00",
       "as_of": "2026-12-14",
       "source": "Yahoo Finance ^TNX — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "dxy": {
-      "value": 105.74,
+      "value": 106.04,
       "unit": "",
       "label": "Dollar index (DXY)",
       "group": "Risk & rates",
       "symbol": "DX-Y.NYB",
-      "prev_close": 105.51,
-      "pct_1d": 0.21,
-      "abs_1d": 0.226,
-      "quote_time": "2026-12-14T13:54:44+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 105.92,
+      "pct_1d": 0.11,
+      "abs_1d": 0.12,
+      "quote_time": "2026-12-15T11:52:26+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance DX-Y.NYB — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "usdjpy": {
-      "value": 161.83,
+      "value": 161.95,
       "unit": "JPY",
       "label": "USD/JPY",
       "group": "FX",
       "symbol": "JPY=X",
-      "prev_close": 161.56,
-      "pct_1d": 0.17,
-      "abs_1d": 0.267,
-      "quote_time": "2026-12-14T14:04:46+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 161.41,
+      "pct_1d": 0.33,
+      "abs_1d": 0.538,
+      "quote_time": "2026-12-15T12:02:28+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance JPY=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "usdmyr": {
-      "value": 4.1715,
+      "value": 4.1755,
       "unit": "MYR",
       "label": "USD/MYR",
       "group": "FX",
       "symbol": "MYR=X",
-      "prev_close": 4.1444,
-      "pct_1d": 0.65,
-      "abs_1d": 0.0271,
-      "quote_time": "2026-12-14T10:06:19+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 4.1708,
+      "pct_1d": 0.11,
+      "abs_1d": 0.0047,
+      "quote_time": "2026-12-15T10:03:40+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance MYR=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "eurusd": {
-      "value": 1.0763,
+      "value": 1.0733,
       "unit": "USD",
       "label": "EUR/USD",
       "group": "FX",
       "symbol": "EURUSD=X",
-      "prev_close": 1.0762,
-      "pct_1d": 0.01,
-      "abs_1d": 0.0001,
-      "quote_time": "2026-12-14T14:04:46+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 1.0785,
+      "pct_1d": -0.48,
+      "abs_1d": -0.0052,
+      "quote_time": "2026-12-15T12:01:43+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance EURUSD=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "wti": {
-      "value": 77.87,
+      "value": 76.99,
       "unit": "USD/bbl",
       "label": "WTI crude (front month)",
       "group": "Commodities",
       "symbol": "CL=F",
-      "prev_close": 77.2,
-      "pct_1d": 0.87,
-      "abs_1d": 0.67,
-      "quote_time": "2026-12-14T13:54:47+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 77.52,
+      "pct_1d": -0.68,
+      "abs_1d": -0.53,
+      "quote_time": "2026-12-15T11:52:26+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance CL=F — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "brent": {
-      "value": 85.52,
+      "value": 82.62,
       "unit": "USD/bbl",
       "label": "Brent crude (front month)",
       "group": "Commodities",
       "symbol": "BZ=F",
-      "prev_close": 84.77,
-      "pct_1d": 0.88,
-      "abs_1d": 0.75,
-      "quote_time": "2026-12-14T13:54:05+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 84.78,
+      "pct_1d": -2.55,
+      "abs_1d": -2.16,
+      "quote_time": "2026-12-15T11:51:56+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance BZ=F — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "gold": {
-      "value": 3734.1,
+      "value": 3717.8,
       "unit": "USD/oz",
       "label": "Gold (front month)",
       "group": "Commodities",
       "symbol": "GC=F",
-      "prev_close": 3743.7,
-      "pct_1d": -0.26,
-      "abs_1d": -9.6,
-      "quote_time": "2026-12-14T13:54:47+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 3689.6,
+      "pct_1d": 0.76,
+      "abs_1d": 28.1999,
+      "quote_time": "2026-12-15T11:52:27+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance GC=F — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "copper": {
-      "value": 5.38,
+      "value": 5.293,
       "unit": "USD/lb",
       "label": "Copper (front month)",
       "group": "Commodities",
       "symbol": "HG=F",
-      "prev_close": 5.389,
-      "pct_1d": -0.17,
-      "abs_1d": -0.009,
-      "quote_time": "2026-12-14T13:54:49+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 5.235,
+      "pct_1d": 1.11,
+      "abs_1d": 0.058,
+      "quote_time": "2026-12-15T11:52:21+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance HG=F — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
     },
     "btc": {
-      "value": 46833.21,
+      "value": 45440.48,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
-      "prev_close": 47585.77,
-      "pct_1d": -1.58,
-      "abs_1d": -752.5634,
-      "quote_time": "2026-12-14T14:04:44+00:00",
-      "as_of": "2026-12-14",
+      "prev_close": 45696.64,
+      "pct_1d": -0.56,
+      "abs_1d": -256.1606,
+      "quote_time": "2026-12-15T12:02:30+00:00",
+      "as_of": "2026-12-15",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
       "error": null
@@ -1428,52 +1428,52 @@
   "global_systemic": {
     "_purpose": "Cross-asset gauges that matter regardless of which country is the proximate story — dollar liquidity, credit stress beyond equity vol, and the energy channel that feeds into every inflation print.",
     "dxy": {
-      "value": 124.5892,
+      "value": 125.1602,
       "unit": "",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-11",
       "source": "FRED:DTWEXBGS (trade-weighted broad dollar index)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-03",
-          "abs": -0.0262,
-          "pct": -0.02
+          "ref": "2026-12-10",
+          "abs": -0.043,
+          "pct": -0.03
         },
         "w1": {
-          "ref": "2026-11-27",
-          "abs": 0.6011,
-          "pct": 0.48
+          "ref": "2026-12-04",
+          "abs": 0.571,
+          "pct": 0.46
         },
         "m1": {
-          "ref": "2026-11-04",
-          "abs": 3.1909,
-          "pct": 2.63
+          "ref": "2026-11-10",
+          "abs": 3.0459,
+          "pct": 2.49
         }
       }
     },
     "us_hy_credit_spread": {
-      "value": 3.76,
+      "value": 3.8,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "FRED:BAMLH0A0HYM2 (ICE BofA US High Yield OAS)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-09",
-          "abs": 0.11,
-          "pct": 3.01
+          "ref": "2026-12-10",
+          "abs": 0.04,
+          "pct": 1.06
         },
         "w1": {
-          "ref": "2026-12-03",
-          "abs": 0.28,
-          "pct": 8.05
+          "ref": "2026-12-04",
+          "abs": 0.25,
+          "pct": 7.04
         },
         "m1": {
-          "ref": "2026-11-10",
-          "abs": 0.46,
-          "pct": 13.94
+          "ref": "2026-11-11",
+          "abs": 0.5,
+          "pct": 15.15
         }
       }
     },
@@ -1503,27 +1503,27 @@
       }
     },
     "rrp": {
-      "value": 0.376,
+      "value": 0.329,
       "unit": "USD bn",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "source": "FRED:RRPONTSYD (Fed overnight reverse repo, daily)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-10",
-          "abs": -2.269,
-          "pct": -85.78
+          "ref": "2026-12-11",
+          "abs": -0.047,
+          "pct": -12.5
         },
         "w1": {
-          "ref": "2026-12-04",
-          "abs": -0.128,
-          "pct": -25.4
+          "ref": "2026-12-07",
+          "abs": -0.357,
+          "pct": -52.04
         },
         "m1": {
-          "ref": "2026-11-10",
-          "abs": 0.224,
-          "pct": 147.37
+          "ref": "2026-11-13",
+          "abs": 0.004,
+          "pct": 1.23
         }
       }
     }
@@ -2244,13 +2244,13 @@
         "Sahm -0.03 < 0.30 (+1)",
         "claims 1M +1.1% ≤ +5% (+1)",
         "NFCI -0.422 < 0, loose (+1)",
-        "3m10y 0.51 > 0 (+1)"
+        "3m10y 0.47 > 0 (+1)"
       ],
       "inflation": "flat",
       "inflation_score": 0,
       "inflation_why": [
         "CPI 3.73% vs 3.35% 3M ago, rising (+2, realised data counts double)",
-        "10Y breakeven 1M -0.11pp (−1)",
+        "10Y breakeven 1M -0.16pp (−1)",
         "WTI 1M -10.8% (−1)"
       ],
       "label": "Transition — growth up, inflation flat"
@@ -2260,31 +2260,31 @@
       "score": -1,
       "why": [
         "net liquidity +18bn over 13W, flat (0)",
-        "real yield 1M +0.02pp (0)",
-        "broad USD 1M +2.6% (−1)"
+        "real yield 1M +0.01pp (0)",
+        "broad USD 1M +2.5% (−1)"
       ]
     },
     "ipo_window": {
       "state": "CAUTION",
-      "flags": 3,
+      "flags": 2,
       "of": 6,
       "checks": [
         {
           "name": "VIX",
-          "value": 26.23,
+          "value": 23.25,
           "bad": true,
           "rule": "> 22 = global risk appetite too weak"
         },
         {
           "name": "KLCI drawdown from 1Y high",
-          "value": 13.98,
+          "value": 14.04,
           "bad": true,
           "rule": "> 10% = local buyers nursing losses"
         },
         {
           "name": "Ringgit 3M move",
-          "value": 3.55,
-          "bad": true,
+          "value": 2.52,
+          "bad": false,
           "rule": "> +3% weaker = foreign money leaving"
         },
         {
@@ -2295,7 +2295,7 @@
         },
         {
           "name": "US HY credit spread",
-          "value": 3.76,
+          "value": 3.8,
           "bad": false,
           "rule": "> 4.5% = risk capital repricing"
         },
