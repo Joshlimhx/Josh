@@ -17,7 +17,7 @@
  "US Gasoline": "normal",
  "US Diesel": "danger",
  "Supply-Chain Pressure (NY Fed)": "watch",
- "S&P 500 drawdown": "watch",
+ "S&P 500 drawdown": "danger",
  "Malaysia CPI (YoY)": "normal",
  "Malaysia Unemployment": "normal",
  "Ringgit 3M move (+ = weaker)": "watch",
