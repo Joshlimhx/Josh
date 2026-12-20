@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:59:27.255998+00:00",
+  "generated_at": "2026-12-20T12:15:41.114314+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,7 +208,7 @@
       "error": null
     },
     "bitcoin": {
-      "value": 46364,
+      "value": 46417,
       "unit": "USD",
       "as_of": "2026-12-20",
       "source": "CoinGecko",
@@ -1410,15 +1410,15 @@
       "error": null
     },
     "btc": {
-      "value": 46367.16,
+      "value": 46416.04,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
-      "prev_close": 45702.83,
-      "pct_1d": 1.45,
-      "abs_1d": 664.3319,
-      "quote_time": "2026-12-20T04:59:58+00:00",
+      "prev_close": 47046.84,
+      "pct_1d": -1.34,
+      "abs_1d": -630.7998,
+      "quote_time": "2026-12-20T12:16:13+00:00",
       "as_of": "2026-12-20",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
