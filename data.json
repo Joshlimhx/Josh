@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-23T18:59:10.075373+00:00",
+  "generated_at": "2026-12-24T01:28:59.414106+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DFF",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-20",
+          "ref": "2026-12-21",
           "abs": 0.0,
           "pct": 0.0
         },
         "w1": {
-          "ref": "2026-12-14",
+          "ref": "2026-12-15",
           "abs": 0.0,
           "pct": 0.0
         },
         "m1": {
-          "ref": "2026-11-21",
+          "ref": "2026-11-22",
           "abs": 0.26,
           "pct": 6.7
         }
@@ -29,20 +29,20 @@
     "ust_10y": {
       "value": 5.02,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DGS10",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-18",
-          "abs": 0.04,
-          "pct": 0.8
+          "ref": "2026-12-21",
+          "abs": 0.0,
+          "pct": 0.0
         },
         "w1": {
-          "ref": "2026-12-14",
-          "abs": 0.16,
-          "pct": 3.29
+          "ref": "2026-12-15",
+          "abs": 0.18,
+          "pct": 3.72
         },
         "m1": {
           "ref": "2026-11-20",
@@ -54,18 +54,18 @@
     "ust_30y": {
       "value": 5.41,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DGS30",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-18",
-          "abs": 0.04,
-          "pct": 0.74
+          "ref": "2026-12-21",
+          "abs": 0.0,
+          "pct": 0.0
         },
         "w1": {
-          "ref": "2026-12-14",
+          "ref": "2026-12-15",
           "abs": 0.17,
           "pct": 3.24
         },
@@ -77,27 +77,27 @@
       }
     },
     "ust_2y": {
-      "value": 4.86,
+      "value": 4.85,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DGS2",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-18",
-          "abs": 0.05,
-          "pct": 1.04
+          "ref": "2026-12-21",
+          "abs": -0.01,
+          "pct": -0.21
         },
         "w1": {
-          "ref": "2026-12-14",
-          "abs": 0.14,
-          "pct": 2.97
+          "ref": "2026-12-15",
+          "abs": 0.18,
+          "pct": 3.85
         },
         "m1": {
           "ref": "2026-11-20",
-          "abs": 0.23,
-          "pct": 4.97
+          "abs": 0.22,
+          "pct": 4.75
         }
       }
     },
@@ -208,17 +208,17 @@
       "error": null
     },
     "bitcoin": {
-      "value": 46896,
+      "value": 47093,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "CoinGecko",
       "tier": "live-api",
       "error": null
     },
     "gold": {
-      "value": 3607.100098,
+      "value": 3609.600098,
       "unit": "USD/oz",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "gold-api.com",
       "tier": "live-api",
       "error": null
@@ -226,16 +226,16 @@
   },
   "japan": {
     "jgb_curve": {
-      "value": 2.754,
+      "value": 2.774,
       "curve": {
-        "10Y": 2.754,
-        "20Y": 3.669,
-        "30Y": 3.998,
-        "40Y": 4.057,
-        "2Y": 1.872
+        "10Y": 2.774,
+        "20Y": 3.686,
+        "30Y": 4.014,
+        "40Y": 4.069,
+        "2Y": 1.883
       },
       "unit": "%",
-      "as_of": "2026/12/22",
+      "as_of": "2026/12/23",
       "source": "MOF Japan — 国債金利情報 (jgbcme.csv)",
       "tier": "live-api",
       "error": null
@@ -481,52 +481,52 @@
       }
     },
     "breakeven_10y": {
-      "value": 2.16,
+      "value": 2.17,
       "unit": "%",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "FRED:T10YIE (10Y breakeven inflation)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-21",
+          "ref": "2026-12-22",
           "abs": 0.01,
-          "pct": 0.47
+          "pct": 0.46
         },
         "w1": {
-          "ref": "2026-12-15",
-          "abs": 0.09,
-          "pct": 4.35
+          "ref": "2026-12-16",
+          "abs": 0.08,
+          "pct": 3.83
         },
         "m1": {
-          "ref": "2026-11-20",
-          "abs": 0.01,
-          "pct": 0.47
+          "ref": "2026-11-23",
+          "abs": 0.04,
+          "pct": 1.88
         }
       }
     },
     "real_yield_10y": {
-      "value": 2.87,
+      "value": 2.86,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DFII10 (10Y TIPS real yield)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-18",
-          "abs": 0.03,
-          "pct": 1.06
+          "ref": "2026-12-21",
+          "abs": -0.01,
+          "pct": -0.35
         },
         "w1": {
-          "ref": "2026-12-14",
+          "ref": "2026-12-15",
           "abs": 0.09,
-          "pct": 3.24
+          "pct": 3.25
         },
         "m1": {
           "ref": "2026-11-20",
-          "abs": 0.1,
-          "pct": 3.61
+          "abs": 0.09,
+          "pct": 3.25
         }
       }
     },
@@ -574,25 +574,25 @@
     "curve_3m10y": {
       "value": 0.57,
       "unit": "pp",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "FRED:T10Y3M (10Y minus 3M Treasury — the Fed's preferred curve recession signal)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-21",
+          "ref": "2026-12-22",
           "abs": 0.0,
           "pct": 0.0
         },
         "w1": {
-          "ref": "2026-12-15",
-          "abs": 0.12,
-          "pct": 26.67
+          "ref": "2026-12-16",
+          "abs": 0.06,
+          "pct": 11.76
         },
         "m1": {
-          "ref": "2026-11-20",
-          "abs": -0.03,
-          "pct": -5.0
+          "ref": "2026-11-23",
+          "abs": 0.02,
+          "pct": 3.64
         }
       }
     },
@@ -665,7 +665,7 @@
     "em_stress_score": {
       "value": 2,
       "unit": "/ 7 flags",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "derived: count of {CNY,KRW,TWD,INR,MXN,BRL} down >5% vs USD over 3M, plus EM corp OAS >5% [FRED:DEXCHUS, FRED:DEXKOUS, FRED:DEXTAUS, FRED:DEXINUS, FRED:DEXMXUS, FRED:DEXBZUS, FRED:BAMLEMCBPIOAS]",
       "tier": "live-api",
       "error": null
@@ -707,11 +707,11 @@
       "error": null
     },
     "interbank_3m": {
-      "value": 3.02,
+      "value": 3.8,
       "unit": "%",
-      "as_of": "2026-12-22",
-      "overnight": 2.76,
-      "source": "BNM public API (api.bnm.gov.my) — interbank 1-month (3M not published today) rate; compare with the OPR for funding-cost stress",
+      "as_of": "2026-12-23",
+      "overnight": 2.77,
+      "source": "BNM public API (api.bnm.gov.my) — interbank 3-month rate; compare with the OPR for funding-cost stress",
       "tier": "live-api",
       "error": null
     },
@@ -754,8 +754,8 @@
       "unit": "pts",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^KLSE (FBM KLCI) — best-effort, unofficial; Bursa Malaysia is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "klci_drawdown": {
       "value": 14.77,
@@ -763,8 +763,8 @@
       "level": 1509.67,
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^KLSE 1Y daily closes — best-effort, unofficial; drawdown from trailing-1-year high",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "brent": {
       "value": 93.05,
@@ -877,7 +877,7 @@
     "pressure_score": {
       "value": 1,
       "unit": "/ 5 inputs up >15% in MYR",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "derived: count of sugar, wheat, cocoa, coffee, palm oil whose 12M price change in ringgit terms exceeds +15%",
       "tier": "live-api",
       "error": null
@@ -1058,10 +1058,10 @@
       "error": null
     },
     "sp500_drawdown": {
-      "value": 6.41,
+      "value": 5.63,
       "unit": "% below 1Y high",
-      "level": 7318.07,
-      "as_of": "2026-12-22",
+      "level": 7378.44,
+      "as_of": "2026-12-23",
       "source": "FRED:SP500 (S&P 500 close; drawdown from trailing-1-year high)",
       "tier": "live-api",
       "error": null
@@ -1106,8 +1106,8 @@
       "quote_time": "2026-12-23T18:59:40+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^GSPC — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "nasdaq": {
       "value": 24948.96,
@@ -1121,8 +1121,8 @@
       "quote_time": "2026-12-23T18:59:39+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^IXIC — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "nikkei": {
       "value": 60196.63,
@@ -1136,8 +1136,8 @@
       "quote_time": "2026-12-23T06:45:03+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^N225 — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "hsi": {
       "value": 22593.49,
@@ -1151,8 +1151,8 @@
       "quote_time": "2026-12-23T08:08:32+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^HSI — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "kospi": {
       "value": 5223.44,
@@ -1166,8 +1166,8 @@
       "quote_time": "2026-12-23T11:05:40+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^KS11 — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "klci": {
       "value": 1536.77,
@@ -1181,8 +1181,8 @@
       "quote_time": "2026-12-23T08:59:44+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^KLSE — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "shcomp": {
       "value": 3578.63,
@@ -1196,8 +1196,8 @@
       "quote_time": "2026-12-23T07:00:29+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance 000001.SS — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "sox": {
       "value": 9711.71,
@@ -1211,8 +1211,8 @@
       "quote_time": "2026-12-23T18:59:40+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^SOX — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "dax": {
       "value": 26305.62,
@@ -1226,8 +1226,8 @@
       "quote_time": "2026-12-23T17:00:00+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^GDAXI — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "cac": {
       "value": 8355.68,
@@ -1241,8 +1241,8 @@
       "quote_time": "2026-12-23T17:05:02+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^FCHI — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ftse": {
       "value": 10907.42,
@@ -1256,8 +1256,8 @@
       "quote_time": "2026-12-23T16:35:30+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^FTSE — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "vix": {
       "value": 15.89,
@@ -1271,8 +1271,8 @@
       "quote_time": "2026-12-23T18:44:31+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^VIX — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "us10y": {
       "value": 5.032,
@@ -1286,8 +1286,8 @@
       "quote_time": "2026-12-23T18:44:36+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance ^TNX — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "dxy": {
       "value": 106.35,
@@ -1301,8 +1301,8 @@
       "quote_time": "2026-12-23T18:49:45+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance DX-Y.NYB — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "usdjpy": {
       "value": 161.8,
@@ -1316,8 +1316,8 @@
       "quote_time": "2026-12-23T18:59:44+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance JPY=X — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "usdmyr": {
       "value": 4.166,
@@ -1331,8 +1331,8 @@
       "quote_time": "2026-12-23T16:49:41+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance MYR=X — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "eurusd": {
       "value": 1.0677,
@@ -1346,8 +1346,8 @@
       "quote_time": "2026-12-23T18:59:07+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance EURUSD=X — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "wti": {
       "value": 81.04,
@@ -1361,8 +1361,8 @@
       "quote_time": "2026-12-23T18:49:47+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance CL=F — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "brent": {
       "value": 88.35,
@@ -1376,8 +1376,8 @@
       "quote_time": "2026-12-23T18:49:21+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance BZ=F — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gold": {
       "value": 3621.9,
@@ -1391,8 +1391,8 @@
       "quote_time": "2026-12-23T18:49:37+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance GC=F — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "copper": {
       "value": 5.47,
@@ -1406,8 +1406,8 @@
       "quote_time": "2026-12-23T18:49:46+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance HG=F — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "btc": {
       "value": 46866.36,
@@ -1421,8 +1421,8 @@
       "quote_time": "2026-12-23T18:59:48+00:00",
       "as_of": "2026-12-23",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
-      "tier": "live-api",
-      "error": null
+      "tier": "stale",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   },
   "global_systemic": {
@@ -1503,27 +1503,27 @@
       }
     },
     "rrp": {
-      "value": 0.262,
+      "value": 1.415,
       "unit": "USD bn",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "FRED:RRPONTSYD (Fed overnight reverse repo, daily)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-21",
-          "abs": -0.034,
-          "pct": -11.49
+          "ref": "2026-12-22",
+          "abs": 1.153,
+          "pct": 440.08
         },
         "w1": {
-          "ref": "2026-12-15",
-          "abs": -0.07,
-          "pct": -21.08
+          "ref": "2026-12-16",
+          "abs": -8.456,
+          "pct": -85.67
         },
         "m1": {
-          "ref": "2026-11-20",
-          "abs": -0.139,
-          "pct": -34.66
+          "ref": "2026-11-23",
+          "abs": 1.065,
+          "pct": 304.29
         }
       }
     }
@@ -2250,7 +2250,7 @@
       "inflation_score": 2,
       "inflation_why": [
         "CPI 3.73% vs 3.35% 3M ago, rising (+2, realised data counts double)",
-        "10Y breakeven 1M +0.01pp (0)"
+        "10Y breakeven 1M +0.04pp (0)"
       ],
       "label": "Reflation / overheating — growth up, inflation up"
     },
@@ -2259,14 +2259,14 @@
       "score": -1,
       "why": [
         "net liquidity +26bn over 13W, flat (0)",
-        "real yield 1M +0.10pp (0)",
+        "real yield 1M +0.09pp (0)",
         "broad USD 1M +2.2% (−1)"
       ]
     },
     "ipo_window": {
       "state": "OPEN",
-      "flags": 1,
-      "of": 6,
+      "flags": 0,
+      "of": 5,
       "checks": [
         {
           "name": "VIX",
@@ -2276,8 +2276,8 @@
         },
         {
           "name": "KLCI drawdown from 1Y high",
-          "value": 14.77,
-          "bad": true,
+          "value": null,
+          "bad": null,
           "rule": "> 10% = local buyers nursing losses"
         },
         {
