@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:31:35.602312+00:00",
+  "generated_at": "2026-12-25T18:42:58.428493+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,7 +208,7 @@
       "error": null
     },
     "bitcoin": {
-      "value": 50468,
+      "value": 49424,
       "unit": "USD",
       "as_of": "2026-12-25",
       "source": "CoinGecko",
@@ -1017,27 +1017,27 @@
       }
     },
     "us_epu": {
-      "value": 703.6,
+      "value": 399.8,
       "unit": "index",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "FRED:USEPUINDXD (US Economic Policy Uncertainty, daily)",
       "tier": "live-api",
       "error": null,
       "changes": {
         "d1": {
-          "ref": "2026-12-22",
-          "abs": 434.8,
-          "pct": 161.77
+          "ref": "2026-12-23",
+          "abs": -188.87,
+          "pct": -32.08
         },
         "w1": {
-          "ref": "2026-12-16",
-          "abs": 328.1,
-          "pct": 87.38
+          "ref": "2026-12-17",
+          "abs": -225.57,
+          "pct": -36.07
         },
         "m1": {
-          "ref": "2026-11-23",
-          "abs": 361.44,
-          "pct": 105.64
+          "ref": "2026-11-24",
+          "abs": 63.24,
+          "pct": 18.79
         }
       }
     },
@@ -1130,9 +1130,9 @@
       "label": "Nikkei 225",
       "group": "Equities",
       "symbol": "^N225",
-      "prev_close": 60615.39,
-      "pct_1d": -0.61,
-      "abs_1d": -370.3506,
+      "prev_close": 60196.63,
+      "pct_1d": 0.08,
+      "abs_1d": 48.4111,
       "quote_time": "2026-12-25T06:45:03+00:00",
       "as_of": "2026-12-25",
       "source": "Yahoo Finance ^N225 — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1190,9 +1190,9 @@
       "label": "Shanghai Composite",
       "group": "Equities",
       "symbol": "000001.SS",
-      "prev_close": 3583.72,
-      "pct_1d": -0.73,
-      "abs_1d": -25.9871,
+      "prev_close": 3578.63,
+      "pct_1d": -0.58,
+      "abs_1d": -20.89,
       "quote_time": "2026-12-25T07:00:19+00:00",
       "as_of": "2026-12-25",
       "source": "Yahoo Finance 000001.SS — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1410,15 +1410,15 @@
       "error": null
     },
     "btc": {
-      "value": 50441.17,
+      "value": 49416.46,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
       "prev_close": 49187.5,
-      "pct_1d": 2.55,
-      "abs_1d": 1253.6739,
-      "quote_time": "2026-12-25T10:32:05+00:00",
+      "pct_1d": 0.47,
+      "abs_1d": 228.9639,
+      "quote_time": "2026-12-25T18:43:35+00:00",
       "as_of": "2026-12-25",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
