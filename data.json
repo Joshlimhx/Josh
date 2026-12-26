@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:40:13.031114+00:00",
+  "generated_at": "2026-12-26T21:49:48.574650+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,7 +208,7 @@
       "error": null
     },
     "bitcoin": {
-      "value": 49380,
+      "value": 49149,
       "unit": "USD",
       "as_of": "2026-12-26",
       "source": "CoinGecko",
@@ -1350,14 +1350,14 @@
       "error": null
     },
     "wti": {
-      "value": 80.93,
+      "value": 80.63,
       "unit": "USD/bbl",
       "label": "WTI crude (front month)",
       "group": "Commodities",
       "symbol": "CL=F",
       "prev_close": 81.29,
-      "pct_1d": -0.44,
-      "abs_1d": -0.36,
+      "pct_1d": -0.81,
+      "abs_1d": -0.66,
       "quote_time": "2026-12-24T18:44:59+00:00",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance CL=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1365,14 +1365,14 @@
       "error": null
     },
     "brent": {
-      "value": 88.22,
+      "value": 87.94,
       "unit": "USD/bbl",
       "label": "Brent crude (front month)",
       "group": "Commodities",
       "symbol": "BZ=F",
       "prev_close": 90.65,
-      "pct_1d": -2.68,
-      "abs_1d": -2.43,
+      "pct_1d": -2.99,
+      "abs_1d": -2.71,
       "quote_time": "2026-12-24T18:43:37+00:00",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance BZ=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1410,15 +1410,15 @@
       "error": null
     },
     "btc": {
-      "value": 49366.66,
+      "value": 49190.86,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
       "prev_close": 49856.13,
-      "pct_1d": -0.98,
-      "abs_1d": -489.4689,
-      "quote_time": "2026-12-26T17:40:54+00:00",
+      "pct_1d": -1.33,
+      "abs_1d": -665.2689,
+      "quote_time": "2026-12-26T21:50:24+00:00",
       "as_of": "2026-12-26",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
