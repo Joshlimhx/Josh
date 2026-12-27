@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:44:45.017076+00:00",
+  "generated_at": "2026-12-27T13:15:45.525284+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,7 +208,7 @@
       "error": null
     },
     "bitcoin": {
-      "value": 49241,
+      "value": 49813,
       "unit": "USD",
       "as_of": "2026-12-27",
       "source": "CoinGecko",
@@ -1380,14 +1380,14 @@
       "error": null
     },
     "gold": {
-      "value": 3646.7,
+      "value": 3651.5,
       "unit": "USD/oz",
       "label": "Gold (front month)",
       "group": "Commodities",
       "symbol": "GC=F",
       "prev_close": 3618.6,
-      "pct_1d": 0.78,
-      "abs_1d": 28.0999,
+      "pct_1d": 0.91,
+      "abs_1d": 32.8999,
       "quote_time": "2026-12-24T18:44:57+00:00",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance GC=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1395,14 +1395,14 @@
       "error": null
     },
     "copper": {
-      "value": 5.5135,
+      "value": 5.5125,
       "unit": "USD/lb",
       "label": "Copper (front month)",
       "group": "Commodities",
       "symbol": "HG=F",
       "prev_close": 5.411,
-      "pct_1d": 1.89,
-      "abs_1d": 0.1025,
+      "pct_1d": 1.88,
+      "abs_1d": 0.1015,
       "quote_time": "2026-12-24T18:44:55+00:00",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance HG=F — unofficial, best-effort; the exchange/central bank is the official source",
@@ -1410,15 +1410,15 @@
       "error": null
     },
     "btc": {
-      "value": 49220.92,
+      "value": 49842.37,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
-      "prev_close": 49856.13,
-      "pct_1d": -1.27,
-      "abs_1d": -635.2089,
-      "quote_time": "2026-12-27T05:45:15+00:00",
+      "prev_close": 49297.64,
+      "pct_1d": 1.1,
+      "abs_1d": 544.7255,
+      "quote_time": "2026-12-27T13:16:18+00:00",
       "as_of": "2026-12-27",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
