@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:24:14.745736+00:00",
+  "generated_at": "2027-01-01T23:37:07.461757+00:00",
   "us_global": {
     "fed_funds_rate": {
       "value": 4.14,
@@ -208,7 +208,7 @@
       "error": null
     },
     "bitcoin": {
-      "value": 49262,
+      "value": 47159,
       "unit": "USD",
       "as_of": "2027-01-01",
       "source": "CoinGecko",
@@ -687,24 +687,24 @@
       "unit": "% YoY",
       "as_of": "2026-11-01",
       "source": "DOSM via data.gov.my (cpi_headline index, YoY computed)",
-      "tier": "stale",
-      "error": "cpi_headline: could not get >=13 months of overall CPI rows"
+      "tier": "live-api",
+      "error": null
     },
     "unemployment": {
       "value": 3.0,
       "unit": "%",
       "as_of": "2026-10-01",
       "source": "DOSM via data.gov.my (lfs_month, Labour Force Survey)",
-      "tier": "stale",
-      "error": "The read operation timed out"
+      "tier": "live-api",
+      "error": null
     },
     "gdp_yoy": {
       "value": 5.5,
       "unit": "% YoY (real, quarterly)",
       "as_of": "2026-07-01",
       "source": "DOSM via data.gov.my (gdp_qtr_real, growth_yoy) — date = start of the quarter",
-      "tier": "stale",
-      "error": "The read operation timed out"
+      "tier": "live-api",
+      "error": null
     },
     "interbank_3m": {
       "value": 3.01,
@@ -1313,7 +1313,7 @@
       "prev_close": 162.43,
       "pct_1d": 0.08,
       "abs_1d": 0.123,
-      "quote_time": "2027-01-01T17:26:01+00:00",
+      "quote_time": "2027-01-01T21:59:01+00:00",
       "as_of": "2027-01-01",
       "source": "Yahoo Finance JPY=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1335,15 +1335,15 @@
       "error": null
     },
     "eurusd": {
-      "value": 1.0552,
+      "value": 1.0544,
       "unit": "USD",
       "label": "EUR/USD",
       "group": "FX",
       "symbol": "EURUSD=X",
       "prev_close": 1.0597,
-      "pct_1d": -0.43,
-      "abs_1d": -0.0045,
-      "quote_time": "2027-01-01T04:29:45+00:00",
+      "pct_1d": -0.5,
+      "abs_1d": -0.0053,
+      "quote_time": "2027-01-01T22:29:43+00:00",
       "as_of": "2027-01-01",
       "source": "Yahoo Finance EURUSD=X — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
@@ -1410,15 +1410,15 @@
       "error": "'timestamp'"
     },
     "btc": {
-      "value": 49226.19,
+      "value": 47214.27,
       "unit": "USD",
       "label": "Bitcoin",
       "group": "Crypto",
       "symbol": "BTC-USD",
       "prev_close": 49323.19,
-      "pct_1d": -0.2,
-      "abs_1d": -96.9975,
-      "quote_time": "2027-01-01T17:27:03+00:00",
+      "pct_1d": -4.28,
+      "abs_1d": -2108.9175,
+      "quote_time": "2027-01-01T23:37:42+00:00",
       "as_of": "2027-01-01",
       "source": "Yahoo Finance BTC-USD — unofficial, best-effort; the exchange/central bank is the official source",
       "tier": "live-api",
